@@ -12,6 +12,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - The add-on wouldn't start with the default options ("expected a URL"): an empty `public_url` is now
   accepted, and an invalid one is ignored with a warning in the log.
 
+### Changed
+
+- `public_url` defaults to `http://homeassistant.local:8099`, and the log prints the full feed URLs at
+  startup.
+
 ## [0.1.0] - 12/30/2026
 
 ### Added

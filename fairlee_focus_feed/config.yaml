@@ -17,7 +17,7 @@ options:
   feed_title: "Fairlee Focus notifications"
   refresh_minutes: 15
   max_items: 50
-  public_url: ""
+  public_url: "http://homeassistant.local:8099"
 schema:
   site: "match(^[A-Za-z0-9_-]+$)"
   feed_title: str?

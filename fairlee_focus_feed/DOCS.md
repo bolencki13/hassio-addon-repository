@@ -44,13 +44,13 @@ Any other feed reader on your network can subscribe to the same URLs.
 
 ## Options
 
-| Option            | Default                       | Description                                                                                      |
-| ----------------- | ----------------------------- | ------------------------------------------------------------------------------------------------ |
-| `site`            | `fairleetownvt`               | GOGov site name of the town.                                                                     |
-| `feed_title`      | `Fairlee Focus notifications` | Title of the feeds.                                                                              |
-| `refresh_minutes` | `15`                          | How often to poll GOGov (5–1440).                                                                |
-| `max_items`       | `50`                          | How many of the newest notifications to include (1–500).                                         |
-| `public_url`      | _(empty)_                     | Base URL the feeds are reached at, e.g. `http://homeassistant.local:8099`. Adds feed self-links. |
+| Option            | Default                           | Description                                                                                                                                                                                        |
+| ----------------- | --------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `site`            | `fairleetownvt`                   | GOGov site name of the town.                                                                                                                                                                       |
+| `feed_title`      | `Fairlee Focus notifications`     | Title of the feeds.                                                                                                                                                                                |
+| `refresh_minutes` | `15`                              | How often to poll GOGov (5–1440).                                                                                                                                                                  |
+| `max_items`       | `50`                              | How many of the newest notifications to include (1–500).                                                                                                                                           |
+| `public_url`      | `http://homeassistant.local:8099` | Base URL the feeds are reached at. Used for the feeds' self-links and the URLs printed in the log. Change it if your Home Assistant uses another hostname or IP; clear it to leave self-links out. |
 
 ## Network
 
