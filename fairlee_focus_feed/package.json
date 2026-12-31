@@ -1,0 +1,32 @@
+{
+  "name": "fairlee-focus-feed",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "build:clean": "rm -r ./dist",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint . --ext ts,tsx --report-unused-disable-directives",
+    "lint:fix": "npm run lint -- --fix",
+    "typecheck": "tsc --noEmit -p tsconfig.test.json",
+    "start": "node dist/",
+    "start:dev": "node --env-file .env dist/"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@typescript-eslint/eslint-plugin": "^7.1.0",
+    "@typescript-eslint/parser": "^7.1.0",
+    "eslint": "^8.57.0",
+    "eslint-config-prettier": "^9.1.0",
+    "eslint-plugin-import": "^2.29.1",
+    "eslint-plugin-prettier": "^5.1.3",
+    "fast-xml-parser": "^5.2.0",
+    "prettier": "^3.2.5",
+    "typescript": "^5.5.4",
+    "vitest": "^5.1.1"
+  },
+  "dependencies": {
+    "marked": "^18.0.0"
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "total": 260,
+  "data": [
+    {
+      "id": 83021,
+      "cityId": 554,
+      "createdAt": "2026-12-16T20:27:50.712Z",
+      "updatedAt": "2026-12-16T20:28:22.560Z",
+      "publishedAt": "2026-12-16T20:27:52.080Z",
+      "deactivatedAt": null,
+      "archiveAt": null,
+      "sendAt": null,
+      "headline": "Town Office's - Closed Next Week Dec 21 - 25th ",
+      "tagline": "",
+      "taglineTranslated": null,
+      "body": "![](https://content.govoutreach.com/public/NotifyEditorMedia/fairleetownvt/20261216-b0762d10-e2be-43c1-a543-fde7490c65a0)\n",
+      "authorId": 2504565,
+      "voiceBody": "Town Office's - Closed Next Week Dec 21 - 25th\nFor more information related to this message, please check our website or mobile app Fairlee Focus.",
+      "voiceForceSendAll": false,
+      "voiceAudioResourceId": null,
+      "fromGroup": null,
+      "mainImageUrl": "https://content.govoutreach.com/public/NotifyEditorMedia/fairleetownvt/20261216-b0762d10-e2be-43c1-a543-fde7490c65a0",
+      "sendCount": 0,
+      "ipaws": null,
+      "subscriptionGroups": [
+        {
+          "id": 2722,
+          "cityId": 554,
+          "name": "All",
+          "nameTranslated": "All",
+          "autoSubscribe": true,
+          "visibility": "Public"
+        }
+      ],
+      "listThumbnail": null,
+      "cursor": [1797452872333, "83021"]
+    },
+    {
+      "id": 82490,
+      "cityId": 554,
+      "createdAt": "2026-12-11T13:03:20.663Z",
+      "updatedAt": "2026-12-11T13:03:48.318Z",
+      "publishedAt": "2026-12-11T13:03:21.178Z",
+      "deactivatedAt": null,
+      "archiveAt": null,
+      "sendAt": null,
+      "headline": "Holiday Potluck- 12/16/26 @ 11:30",
+      "tagline": "",
+      "taglineTranslated": null,
+      "body": "![](https://content.govoutreach.com/public/NotifyEditorMedia/fairleetownvt/20261211-d7b8b2ca-201e-4820-a72a-96e327b9998f)\n",
+      "authorId": 2504565,
+      "voiceBody": "Holiday Potluck- 12/16/26 @ 11:30\nFor more information related to this message, please check our website or mobile app Fairlee Focus.",
+      "voiceForceSendAll": false,
+      "voiceAudioResourceId": null,
+      "fromGroup": null,
+      "mainImageUrl": "https://content.govoutreach.com/public/NotifyEditorMedia/fairleetownvt/20261211-d7b8b2ca-201e-4820-a72a-96e327b9998f",
+      "sendCount": 0,
+      "ipaws": null,
+      "subscriptionGroups": [
+        {
+          "id": 2722,
+          "cityId": 554,
+          "name": "All",
+          "nameTranslated": "All",
+          "autoSubscribe": true,
+          "visibility": "Public"
+        }
+      ],
+      "listThumbnail": null,
+      "cursor": [1796994201271, "82490"]
+    },
+    {
+      "id": 81392,
+      "cityId": 554,
+      "createdAt": "2026-12-01T20:57:00.356Z",
+      "updatedAt": "2026-12-01T20:57:33.249Z",
+      "publishedAt": "2026-12-01T20:57:01.199Z",
+      "deactivatedAt": null,
+      "archiveAt": null,
+      "sendAt": null,
+      "headline": "Budget Committee Meeting - Dec. 7th ",
+      "tagline": "",
+      "taglineTranslated": null,
+      "body": "![](https://content.govoutreach.com/public/NotifyEditorMedia/fairleetownvt/20261201-3a4b8cf7-e168-4c14-b8cf-fb99341e3e03)\n",
+      "authorId": 2504565,
+      "voiceBody": "Budget Committee Meeting - Dec. 7th\nFor more information related to this message, please check our website or mobile app Fairlee Focus.",
+      "voiceForceSendAll": false,
+      "voiceAudioResourceId": null,
+      "fromGroup": null,
+      "mainImageUrl": "https://content.govoutreach.com/public/NotifyEditorMedia/fairleetownvt/20261201-3a4b8cf7-e168-4c14-b8cf-fb99341e3e03",
+      "sendCount": 0,
+      "ipaws": null,
+      "subscriptionGroups": [
+        {
+          "id": 2722,
+          "cityId": 554,
+          "name": "All",
+          "nameTranslated": "All",
+          "autoSubscribe": true,
+          "visibility": "Public"
+        }
+      ],
+      "listThumbnail": null,
+      "cursor": [1796158621340, "81392"]
+    },
+    {
+      "id": 81169,
+      "cityId": 554,
+      "createdAt": "2026-11-30T19:27:41.941Z",
+      "updatedAt": "2026-11-30T19:28:10.060Z",
+      "publishedAt": "2026-11-30T19:27:42.554Z",
+      "deactivatedAt": null,
+      "archiveAt": null,
+      "sendAt": null,
+      "headline": "Fairlee Holiday Party",
+      "tagline": "",
+      "taglineTranslated": null,
+      "body": "![](https://content.govoutreach.com/public/NotifyEditorMedia/fairleetownvt/20261130-8adeb23c-71f4-4749-bde3-0c37c23d92f6)\n",
+      "authorId": 2504565,
+      "voiceBody": "Fairlee Holiday Party\nFor more information related to this message, please check our website or mobile app Fairlee Focus.",
+      "voiceForceSendAll": false,
+      "voiceAudioResourceId": null,
+      "fromGroup": null,
+      "mainImageUrl": "https://content.govoutreach.com/public/NotifyEditorMedia/fairleetownvt/20261130-8adeb23c-71f4-4749-bde3-0c37c23d92f6",
+      "sendCount": 0,
+      "ipaws": null,
+      "subscriptionGroups": [
+        {
+          "id": 2722,
+          "cityId": 554,
+          "name": "All",
+          "nameTranslated": "All",
+          "autoSubscribe": true,
+          "visibility": "Public"
+        }
+      ],
+      "listThumbnail": null,
+      "cursor": [1796066862681, "81169"]
+    },
+    {
+      "id": 78242,
+      "cityId": 554,
+      "createdAt": "2026-11-03T17:01:58.645Z",
+      "updatedAt": "2026-11-03T17:02:35.827Z",
+      "publishedAt": "2026-11-03T17:02:00.574Z",
+      "deactivatedAt": null,
+      "archiveAt": null,
+      "sendAt": null,
+      "headline": "Fairlee Town Water Users",
+      "tagline": "Water System Service Planned",
+      "body": "The Fairlee Water Department will be flushing the town’s water mains and hydrants during the week of November 9th. Water main flushing through hydrants is a critical maintenance practice to ensure water quality, remove sediment, and verify system performance.\n\nDuring flushing, water may temporarily appear discolored or have reduced clarity. Residents are advised to collect water for drinking or cooking before flushing begins.  You may also want to avoid using water for laundry or dishwashing during flushing to prevent possible staining.\n\nHydrant flushing is generally non-emergency, but it is essential for maintaining safe, reliable, and high-quality water distribution systems.\n\nThank you!\n\nFairlee Water Commissioners",
+      "authorId": 2504555,
+      "voiceBody": "Fairlee Town Water Users, Water System Service Planned, The Fairlee Water Department will be flushing the town’s water mains and hydrants during the week of November 9th. Water main flushing through hydrants is a critical maintenance practice to ensure water quality, remove sediment, and verify system performance.\n\nDuring flushing, water may temporarily appear discolored or have reduced clarity. Residents are advised to collect water for drinking or cooking before flushing begins.  You may also want to avoid using water for laundry or dishwashing during flushing to prevent possible staining.\n\nHydrant flushing is generally non-emergency, but it is essential for maintaining safe, reliable, and high-quality water distribution systems.\n\nThank you!\n\nFairlee Water Commissioners\nFor more information related to this message, please check our website or mobile app Fairlee Focus.",
+      "voiceForceSendAll": false,
+      "voiceAudioResourceId": null,
+      "fromGroup": null,
+      "mainImageUrl": null,
+      "sendCount": 0,
+      "ipaws": null,
+      "subscriptionGroups": [
+        {
+          "id": 2722,
+          "cityId": 554,
+          "name": "All",
+          "nameTranslated": "All",
+          "autoSubscribe": true,
+          "visibility": "Public"
+        }
+      ],
+      "listThumbnail": null,
+      "cursor": [1793725320967, "78242"]
+    }
+  ]
+}

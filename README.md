@@ -8,6 +8,7 @@ A Home Assistant add-on repository maintained for personal use.
 | --- | --- |
 | [PostgreSQL](postgres/README.md) | PostgreSQL database server, upgraded to the latest stable major version. |
 | [Fairlee drive-in movies](fairlee_drive_in/CHANGELOG.md) | Publishes what's showing at the Fairlee, VT drive-in to Home Assistant over MQTT. |
+| [Fairlee Focus notifications feed](fairlee_focus_feed/DOCS.md) | Republishes the Fairlee Focus app's notifications as RSS, Atom and JSON feeds. |
 
 ### PostgreSQL
 
@@ -16,6 +17,10 @@ This is a fork of the original `matt-FFFFFF/hassio-addon-repository`, which was 
 ### Fairlee drive-in movies
 
 Previously published from its own repository, [bolencki13/fairlee-drive-in-mqtt-addon](https://github.com/bolencki13/fairlee-drive-in-mqtt-addon), and merged in here (with its history) so every add-on installs from one repository. It needs an MQTT broker: either the one configured in Home Assistant (e.g. the Mosquitto add-on) or one set in the add-on options.
+
+### Fairlee Focus notifications feed
+
+Polls the public GOGov API behind the Fairlee Focus app and serves the town's notifications as RSS 2.0, Atom 1.0 and JSON Feed 1.1 on port 8099, for Home Assistant's built-in Feedreader integration or any other feed reader. See [fairlee_focus_feed/DOCS.md](fairlee_focus_feed/DOCS.md).
 
 ## Adding this repository to Home Assistant
 
