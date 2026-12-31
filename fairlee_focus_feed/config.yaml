@@ -1,6 +1,6 @@
 name: "Fairlee Focus notifications feed"
 description: "Republishes the Fairlee Focus (GOGov) app's notifications as RSS, Atom and JSON feeds."
-version: "0.1.0"
+version: "0.1.1"
 slug: "fairlee_focus_feed"
 url: "https://github.com/bolencki13/hassio-addon-repository/tree/main/fairlee_focus_feed"
 init: false
@@ -17,10 +17,10 @@ options:
   feed_title: "Fairlee Focus notifications"
   refresh_minutes: 15
   max_items: 50
-  public_url: ""
+  public_url: "http://homeassistant.local:8099"
 schema:
   site: "match(^[A-Za-z0-9_-]+$)"
   feed_title: str?
   refresh_minutes: int(5,1440)
   max_items: int(1,500)
-  public_url: url?
+  public_url: str?

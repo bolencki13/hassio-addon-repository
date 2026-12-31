@@ -27,11 +27,15 @@ const app = startApp({
   refreshIntervalMs: config.refreshIntervalMs,
 });
 
-server.listen(config.port, () =>
+server.listen(config.port, () => {
+  const base = config.publicUrl ?? `http://<host>:${config.port}`;
   console.log(
-    `Serving /rss.xml, /atom.xml and /feed.json on port ${config.port}`,
-  ),
-);
+    `Serving feeds on port ${config.port}:\n` +
+      ["rss.xml", "atom.xml", "feed.json"]
+        .map((path) => `  ${base}/${path}`)
+        .join("\n"),
+  );
+});
 
 for (const signal of ["SIGTERM", "SIGINT"] as const) {
   process.once(signal, () => {

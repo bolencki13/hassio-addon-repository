@@ -28,6 +28,27 @@ const int = (value: string | undefined, fallback: number, min: number) => {
   return Number.isFinite(parsed) ? Math.max(min, parsed) : fallback;
 };
 
+/** Accepts an absolute http(s) URL; anything else is ignored with a warning. */
+export function parsePublicUrl(
+  value: string | undefined,
+  warn: (message: string) => void = console.warn,
+): string | undefined {
+  const trimmed = value?.trim();
+  if (!trimmed) return undefined;
+  try {
+    const url = new URL(trimmed);
+    if (url.protocol === "http:" || url.protocol === "https:") {
+      return url.toString().replace(/\/+$/, "");
+    }
+  } catch {
+    // fall through
+  }
+  warn(
+    `Ignoring public_url "${trimmed}": expected a URL like http://homeassistant.local:8099`,
+  );
+  return undefined;
+}
+
 export function loadConfig(env: NodeJS.ProcessEnv = process.env): AppConfig {
   const site = (env.GOGOV_SITE || "fairleetownvt").trim();
   return {
@@ -37,6 +58,6 @@ export function loadConfig(env: NodeJS.ProcessEnv = process.env): AppConfig {
     maxItems: int(env.MAX_ITEMS, 50, 1),
     refreshIntervalMs: int(env.REFRESH_MINUTES, 15, 5) * MINUTE,
     port: int(env.PORT, 8099, 1),
-    publicUrl: env.PUBLIC_URL?.trim().replace(/\/+$/, "") || undefined,
+    publicUrl: parsePublicUrl(env.PUBLIC_URL),
   };
 }
