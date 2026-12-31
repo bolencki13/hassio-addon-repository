@@ -1,0 +1,26 @@
+name: "Fairlee Focus notifications feed"
+description: "Republishes the Fairlee Focus (GOGov) app's notifications as RSS, Atom and JSON feeds."
+version: "0.1.0"
+slug: "fairlee_focus_feed"
+url: "https://github.com/bolencki13/hassio-addon-repository/tree/main/fairlee_focus_feed"
+init: false
+arch:
+  - aarch64
+  - amd64
+ports:
+  8099/tcp: 8099
+ports_description:
+  8099/tcp: "Feed server (/rss.xml, /atom.xml, /feed.json). Clear to keep the feed inside Home Assistant."
+# site is the GOGov site slug; fairleetownvt is Fairlee, VT. Other GOGov towns work too.
+options:
+  site: "fairleetownvt"
+  feed_title: "Fairlee Focus notifications"
+  refresh_minutes: 15
+  max_items: 50
+  public_url: ""
+schema:
+  site: "match(^[A-Za-z0-9_-]+$)"
+  feed_title: str?
+  refresh_minutes: int(5,1440)
+  max_items: int(1,500)
+  public_url: url?
