@@ -1,2 +1,2 @@
-
+cd fairlee_drive_in || exit 1
 ./node_modules/.bin/lint-staged

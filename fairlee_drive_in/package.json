@@ -17,7 +17,7 @@
     "lint:fix": "npm run lint -- --fix",
     "start": "node dist/",
     "start:dev": "node --env-file .env dist/",
-    "prepare": "npx husky install",
+    "prepare": "cd .. && husky fairlee_drive_in/.husky",
     "test:watch": "vitest"
   },
   "devDependencies": {
