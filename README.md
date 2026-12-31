@@ -1,8 +1,21 @@
 # My Addon Repo
 
-A Home Assistant add-on repository maintained for personal use, containing a single add-on: **PostgreSQL**.
+A Home Assistant add-on repository maintained for personal use.
 
-This is a fork of the original `matt-FFFFFF/hassio-addon-repository`, which was archived after its PostgreSQL add-on fell behind (stuck on PostgreSQL 12, while Home Assistant requires PostgreSQL 15+). All other add-ons from the upstream repo have been removed here, and PostgreSQL has been upgraded to the latest stable major version, with an automatic, non-destructive in-place upgrade path from existing 12.x data. See [postgres/README.md](postgres/README.md) for details.
+## Add-ons
+
+| Add-on | Description |
+| --- | --- |
+| [PostgreSQL](postgres/README.md) | PostgreSQL database server, upgraded to the latest stable major version. |
+| [Fairlee drive-in movies](fairlee_drive_in/CHANGELOG.md) | Publishes what's showing at the Fairlee, VT drive-in to Home Assistant over MQTT. |
+
+### PostgreSQL
+
+This is a fork of the original `matt-FFFFFF/hassio-addon-repository`, which was archived after its PostgreSQL add-on fell behind (stuck on PostgreSQL 12, while Home Assistant requires PostgreSQL 15+). PostgreSQL has been upgraded to the latest stable major version, with an automatic, non-destructive in-place upgrade path from existing 12.x data. See [postgres/README.md](postgres/README.md) for details.
+
+### Fairlee drive-in movies
+
+Previously published from its own repository, [bolencki13/fairlee-drive-in-mqtt-addon](https://github.com/bolencki13/fairlee-drive-in-mqtt-addon), and merged in here (with its history) so every add-on installs from one repository. It needs an MQTT broker: either the one configured in Home Assistant (e.g. the Mosquitto add-on) or one set in the add-on options.
 
 ## Adding this repository to Home Assistant
 
